@@ -90,7 +90,7 @@
 !        
       elseif(lakonl(2:2).eq.'H') then
         call e_c3d_uh(s,ff,nelem,mi,ielprop,prop,stiffness,
-     &       buckling,rhsi,mass)
+     &       buckling,rhsi,mass,kon,ipkon,vold)
 !
       elseif(lakonl(2:2).eq.'B') then
         call e_c3d_ub(co,kon,ipkon,nelem,mi,ielprop,prop,s,ff,
